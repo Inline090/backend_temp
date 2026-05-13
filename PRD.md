@@ -4,7 +4,9 @@
 
 Backend API for Project Management System
 
-Project Camp Backend is a RESTful API service designed to support collaborative project management. The system enables teams to organize projects, manage tasks with subtasks, maintain project notes, and handle user authentication with role-based access control.
+The idea behind this project was to create a backend similar to what real project management tools use internally — where multiple users can work on projects together, manage tasks, assign roles, upload files, and track progress in an organized way.
+
+The API is built with Node.js, Express, and MongoDB, and follows a modular structure with separate layers for routes, controllers, middleware, validators, and database models. JWT authentication is used for securing routes, while permission middleware ensures that only authorized users can perform sensitive actions like managing members or deleting projects.
 
 ### 2. Target Users
 
